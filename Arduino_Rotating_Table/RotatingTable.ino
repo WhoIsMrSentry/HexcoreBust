@@ -9,6 +9,8 @@
   Pin assignments can be changed via the constants below if needed.
 */
 
+// NOTE: previous commits included bilingual comment edits.
+
 // --- Settings (easily configurable) ----------------
 // Edit the following constants to match your setup
 const int STEP_PINS[4] = {8, 9, 10, 11}; // IN1, IN2, IN3, IN4 -> ULN2003
