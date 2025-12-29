@@ -9,7 +9,7 @@
   Pin assignments can be changed via the constants below if needed.
 */
 
-// NOTE: previous commits included bilingual comment edits.
+// Final: English-only comments maintained.
 
 // --- Settings (easily configurable) ----------------
 // Edit the following constants to match your setup
